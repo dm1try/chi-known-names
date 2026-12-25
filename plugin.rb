@@ -261,11 +261,10 @@ class KnownNames
   end
 end
 
-# What chi loads: one KnownNames, built once from config.yml
+# The host loads one KnownNames, built once from config.yml
 # `bundles: known-names:` when the plugin loads, on before_tool_call at
-# priority 50. A raise in the handler is logged and the call goes on
-# (chi.on's log policy); KnownNames#call turns its own errors into a
-# notice first.
+# priority 50. A raise in the handler is logged and the call goes on;
+# KnownNames#call turns its own errors into a notice first.
 class Plugin
   PRIORITY = 50
 
