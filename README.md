@@ -1,6 +1,6 @@
 # known-names
 
-Catches a near-miss of a protected name in a tool call and rejects it with the right spelling. It protects the home folder name, login, git name and email, repository name, and names from configuration. It scans commands, working directories and paths, not file contents.
+A model that once misspells a name in a path keeps copying the mistake, and every call after it fails. known-names stops those misspellings for [chi](https://github.com/dm1try/samagotchi): it compares names in a command or path with the ones it knows (your home folder, login, git name and email local part, repository name, and any you add) and answers with the right spelling.
 
 ```sh
 chi bundle install known-names
@@ -35,4 +35,6 @@ chi bundle check .   # the manifest and its checksums (--fix updates them)
 chi bundle test .    # the specs
 ```
 
-A release is a new `version:` in `manifest.yml` and a tag `v` + that version.
+A release is a new `version:` in `manifest.yml` and a tag `v` + that version. chi ships a copy of a tagged version.
+
+MIT license.

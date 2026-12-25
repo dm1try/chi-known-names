@@ -33,7 +33,7 @@ class KnownNames
   PART_SPLIT = /[-_.]+/
   # Separators at a token's start or end, dropped before it is compared.
   EDGE_SEPARATORS = /\A[-_.]+|[-_.]+\z/
-  # A candidate with a shell glob character is not checked: `workato*`
+  # A candidate with a shell glob character is not checked: `acme*`
   # is a pattern over the name, not a misspelling of it.
   GLOB = /[*?\[\]{}]/
   ASK_OPTIONS = ["Correct it and run", "Run as is", "Deny"].freeze

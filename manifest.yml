@@ -9,6 +9,6 @@ files:
   known_names.md: sha256:d5348b95b6c655017b541910b36e384220da280818160201f6ec9a50e1e4287c
 plugin:
   file: plugin.rb
-  sha256: sha256:50c3e2dfe2dfd7cbc126f030029b9ba41e9a65ed6323971d344571b103aceca6
+  sha256: sha256:74fcc1ea51209b7b0797e80a938f599dfb29ee2cff85c040842a780f21a0c793
 # config.yml bundles: known-names: (another key warns; an older chi ignores this)
 settings: [names, ignore, mode, derive, min_length, max_distance]
