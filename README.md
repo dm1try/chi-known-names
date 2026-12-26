@@ -28,6 +28,8 @@ bundles:
 | `min_length` | `6` | Skip shorter names and tokens |
 | `max_distance` | 1 under 10 characters, otherwise 2 | Allowed edits for a near miss |
 
+CamelCase forms and separator-only variants such as `coffee-assistant` for `coffee_assistant` are accepted; removing a separator (`coffeeassistant`) is still a near miss. A known name followed by a backslash and its suffix is accepted, and corrections keep a glued `-r` option.
+
 ## Development
 
 ```sh
